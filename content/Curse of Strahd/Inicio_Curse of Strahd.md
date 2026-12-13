@@ -1,0 +1,1 @@
+Dende aquí podes acceder a todo o coñecemento da campaña que xogamos de Curse of Strahd.

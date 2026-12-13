@@ -1,5 +1,5 @@
 - # Campaña de [[Inicio_DL|Dragonlance]]
 - # Campaña de [[Inicio_Noghgul|Noghgul]]
-- # Campaña de [[Campaña/Inicio_|]]
+- # Campaña de [[Inicio_Curse of Strahd|Curse of Strahd]]
 
 Agradecementos a Mateo Abalo García, DM e mente pensante detrás das innovacións nestas campañas.
