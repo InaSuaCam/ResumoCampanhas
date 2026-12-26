@@ -1,1 +1,1 @@
-Dende aquí podes acceder a todo o coñecemento da campaña que xogamos de Curse of Strahd.
+Dende aquí podes acceder a todo o coñecemento da campaña que xogamos de Curse of Strahd. Se estás empezando, le [[Sesión 1_CoS]].

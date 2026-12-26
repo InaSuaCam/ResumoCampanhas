@@ -1,0 +1,1 @@
+Irmá de [[Ismark Kolyana]] e filla do defunto burgomaestre da [[Aldea de Barovia]]. Foi escoltada ata a aldea de [[Vallaki]], despois de ser atacada varias noites polo [[Strahd von Zarovich|Diaño Strahd]].

@@ -1,0 +1,1 @@
+Aldea natal de [[Ismark Kolyana|Ismark]] e [[Ireena Kolyana]]. Conta cunha pequena taberna, [[Sangue de Vide]].

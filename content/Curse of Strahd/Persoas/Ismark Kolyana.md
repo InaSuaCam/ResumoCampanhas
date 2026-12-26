@@ -1,0 +1,1 @@
+Irmán de [[Ireena Kolyana]] e fillo do defunto burgomaestre da [[Aldea de Barovia]]. Encargou ao grupo escoltar á súa irmá ata a aldea de [[Vallaki]], despois de ser atacada varias noites polo [[Strahd von Zarovich|Diaño Strahd]].

@@ -1,0 +1,9 @@
+- Que é un limpador?
+- Que facía [[Bernhard Lebesgue]] antes de ser un vagabundo alcohólico?
+- Que pasou con [[Gertruda]]?
+- Que pasou coa moza que perderon os [[Visanti]] do [[Lago Tser]]?
+- Que hai no sur?
+- Que é a cripta do can tolo?
+- Que paladín caído en desgraza vaga na garida dun dragón morto?
+- Que quere a persoa misteriosa do bosque?
+- Que pasou no [[Mago dos Viños]]?

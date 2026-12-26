@@ -1,0 +1,1 @@
+Taberna da [[Aldea de Barovia]].

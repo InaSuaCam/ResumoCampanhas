@@ -1,0 +1,1 @@
+Señor do [[Castelo Ravenloft]] e toda [[Barovia]].
