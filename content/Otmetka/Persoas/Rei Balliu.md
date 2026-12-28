@@ -1,6 +1,5 @@
 ---
 tags:
-  - Persoa
 ---
 O Rei Balliu goberna o [[Reino de Forés]], aínda que dividiu o reino en varios condados e marcas para faciliar a súa xestión.
 

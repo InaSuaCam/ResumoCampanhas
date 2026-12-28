@@ -1,6 +1,5 @@
 ---
 tags:
-  - Persoa
 ---
 A Raíña Vanat goberna o [[Reino de Forés]], aínda que o seu poder é bastante limitado fóra da capital.
 

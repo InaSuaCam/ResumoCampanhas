@@ -1,6 +1,5 @@
 ---
 tags:
-  - Lugar
 ---
 Reino gobernado polo [[Rei Balliu]] e a [[Raíña Vanat]]. Está dividido en condados, ducados e unha marca, a [[Marca de Azur]]. Os territorios do Reino de Forés comprenden:
 
@@ -14,4 +13,4 @@ Reino gobernado polo [[Rei Balliu]] e a [[Raíña Vanat]]. Está dividido en con
 - Ducado 5.
 - Capital.
 
-[[Mapa_V1.png]]
+![[Mapa_V1.png]]

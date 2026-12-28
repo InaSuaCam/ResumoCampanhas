@@ -1,6 +1,5 @@
 ---
 tags:
-  - Lugar
 ---
 A Illa do Lume, tamén coñecida como o Condado de Kakutani, é unha illa situada no sur do [[Reino de Forés]]. Ao seu nome débese a que no centro da illa hai un volcán, orixinado polas explosións arcanas que sofren os diversos meteoros que caeron na illa milenios atrás.
 

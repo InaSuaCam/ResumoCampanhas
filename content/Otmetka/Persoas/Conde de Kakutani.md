@@ -1,6 +1,5 @@
 ---
 tags:
-  - Persoa
 ---
 O conde de Kakutani goberna o [[Illa do Lume|Condado de Kakutani]], aínda que non é nada querido polos tielfings nativos, xa que o seu pai traizoou aos seus para ascender á nobreza foresiana.
 

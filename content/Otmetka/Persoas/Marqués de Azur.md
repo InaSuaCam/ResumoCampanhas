@@ -1,6 +1,5 @@
 ---
 tags:
-  - Persoa
 ---
 O marqués de Azur goberna a [[Marca de Azur]] por mandato do [[Rei Balliu]]. É o encargado de buscar aventureiros para explorar as [[Terras Descoñecidas]].
 

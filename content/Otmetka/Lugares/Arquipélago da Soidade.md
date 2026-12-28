@@ -1,6 +1,5 @@
 ---
 tags:
-  - Lugar
 ---
 O Arquipélago da Soidade, tamén coñecido como o Condado de Fordsuhaf, é un arquipélago situado no norte do [[Reino de Forés]]. Ao seu nome débese a que está formado por seis illas separadas nas que neva constantemente, reducindo drasticamente a cantidade de xente que sae da súa casa comparando co resto do [[Reino de Forés]].
 

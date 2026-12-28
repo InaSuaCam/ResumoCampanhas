@@ -1,6 +1,5 @@
 ---
 tags:
-  - Evento
 ---
 A Guerra do Horizonte foi un conflito bélico que comezou no ano 944 do calendario foresiano e rematou no ano 946 deste mesmo calendario.
 
