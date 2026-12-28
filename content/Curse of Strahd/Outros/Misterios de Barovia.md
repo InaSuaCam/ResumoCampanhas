@@ -7,3 +7,9 @@
 - Que paladín caído en desgraza vaga na garida dun dragón morto?
 - Que quere a persoa misteriosa do bosque?
 - Que pasou no [[Mago dos Viños]]?
+- Por que ten [[Izek]] as bonecas co aspecto de [[Ireena Kolyana]]?
+- Que pretendía o culto de [[Fiona Wachter]]?
+- Que información hai no libro de [[Fiona Wachter]]?
+- Quen é o patrón de [[Néstor Rozov]]?
+- Que fixo [[Bluto Krogaron]] para que se lle asocien desaparicións?
+- Que é a tenda pechada misteriosa do ataúde?
