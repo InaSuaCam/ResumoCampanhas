@@ -1,0 +1,1 @@
+Coñecímolo na [[Sesión 1_CoS|sesión 1]] como Rictavio. [[Néstor Rozov]] liberou o tigre dentes de sable do seu carromato e rouboulle unha boa parte das súas pertenzas.

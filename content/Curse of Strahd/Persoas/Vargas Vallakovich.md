@@ -1,0 +1,1 @@
+Barón de [[Vallaki]]. Está casado con [[Lydia Petrovich]], coa que ten un fillo. Torturou a [[Bernhard Lebesgue]] xunto ao seu lacaio [[Izek]]. Cre que a forma de liberar [[Vallaki]] da influencia de [[Strahd von Zarovich]] é que todos na aldea sexan felices.

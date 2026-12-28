@@ -1,0 +1,1 @@
+Espía que estaba ao servizo de [[Fiona Wachter]], ata que [[Néstor Rozov]] mercou o seu silencio porque non quería matalo como [[Bernhard Lebesgue]] propuña.

@@ -1,0 +1,1 @@
+Lago de [[Barovia]] onde existe un campamento de [[vistani]].

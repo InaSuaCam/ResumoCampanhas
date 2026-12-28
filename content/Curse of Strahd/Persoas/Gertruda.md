@@ -1,0 +1,1 @@
+Rapaza da [[Aldea de Barovia]]. Segundo os [[vistani]] do [[Lago Tser]], está no [[Castelo Ravenloft]].

@@ -1,0 +1,1 @@
+Matón ao servizo do barón [[Vargas Vallakovich]]. Ten unha colección extremadamente grande de bonecas co aspecto de [[Ireena Kolyana]]. Cortoulle unha orella a [[Bernhard Lebesgue]] e o nariz a [[Manchego Hyden]].

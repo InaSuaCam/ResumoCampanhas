@@ -1,0 +1,1 @@
+Cura de [[Vallaki]]. É irmán de [[Lydia Petrovich]].

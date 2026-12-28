@@ -1,0 +1,1 @@
+Oponente política do barón [[Vargas Vallakovich]]. Ten unha filla, [[Stela Wachter]]. É seguidora de [[Strahd von Zarovich]] e ten un círculo demoníaco no soto da súa casa.
