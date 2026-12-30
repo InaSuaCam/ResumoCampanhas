@@ -1,3 +1,6 @@
+---
+title: Inicio
+---
 - # Campaña de [[Inicio_DL|Dragonlance]]
 - # Campaña de [[Inicio_Noghgul|Noghgul]]
 - # Campaña de [[Inicio_Curse of Strahd|Curse of Strahd]]
