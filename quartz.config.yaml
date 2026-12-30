@@ -175,6 +175,12 @@ plugins:
     layout:
       position: right
       priority: 50
+      
+- source: github:quartz-community/tag-page
+    enabled: true
+  - source: github:quartz-community/404-page
+    enabled: true
+
   - source: github:quartz-community/article-title
     enabled: true
     layout:
@@ -301,7 +307,4 @@ layout:
         right: []
     canvas: {}
     bases: {}
-  - source: github:quartz-community/tag-page
-    enabled: true
-  - source: github:quartz-community/404-page
-    enabled: true
+  
