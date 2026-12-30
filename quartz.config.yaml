@@ -301,3 +301,7 @@ layout:
         right: []
     canvas: {}
     bases: {}
+  - source: github:quartz-community/tag-page
+    enabled: true
+  - source: github:quartz-community/404-page
+    enabled: true
