@@ -152,7 +152,7 @@ plugins:
     enabled: true
   - source: github:quartz-community/tag-page
     enabled: true
-  - source: github:quartz-community/404-page
+  - source: github:quartz-community/not-found-page
     enabled: true
   - source: github:quartz-community/explorer
     enabled: true
