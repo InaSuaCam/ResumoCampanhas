@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: pt-PT
+  locale: gl-ES
   baseUrl: inasuacam.github.io/ResumoCampanhas
   ignorePatterns:
     - private
